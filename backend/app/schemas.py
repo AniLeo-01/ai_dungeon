@@ -1,5 +1,3 @@
-"""app/schemas.py — Pydantic v2 request/response schemas."""
-
 from __future__ import annotations
 from typing import Any
 from pydantic import BaseModel, Field

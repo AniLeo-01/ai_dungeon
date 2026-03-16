@@ -1,9 +1,3 @@
-"""
-Tool 6 — React UI Generator
-Generates a complete TypeScript/React game component (GeneratedGame.tsx).
-The component renders the full 8-bit RPG in the browser using canvas + React state.
-"""
-
 import json
 from smolagents import Tool
 from .base import llm_code

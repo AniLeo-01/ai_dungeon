@@ -1,11 +1,3 @@
-"""
-routers/build.py
-POST /api/build          — start a build session, returns session_id
-GET  /api/build/{id}/stream — SSE stream of build progress
-GET  /api/build/{id}/status — poll current status
-GET  /api/build/{id}/assets — return generated code assets
-"""
-
 from __future__ import annotations
 import asyncio
 import json

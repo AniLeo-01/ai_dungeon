@@ -1,10 +1,3 @@
-"""
-Tool 8 — Map Builder & Verifier
-Generates a verified 20×15 tile map with guaranteed connectivity.
-Uses procedural generation + flood-fill verification + auto-repair.
-The player start and all entity positions are guaranteed reachable.
-"""
-
 import random
 from collections import deque
 from smolagents import Tool

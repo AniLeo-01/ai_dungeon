@@ -1,5 +1,3 @@
-"""Tool 1 — World Builder: generates world lore, quest, factions."""
-
 import json
 from smolagents import Tool
 from .base import llm_json

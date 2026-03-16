@@ -1,13 +1,3 @@
-"""
-app/config.py — Application settings loaded from .env
-
-LLM provider is selected via LLM_PROVIDER (anthropic | openai | custom).
-All three are accessed through the OpenAI-compatible client interface:
-  - Anthropic : base_url=https://api.anthropic.com/v1
-  - OpenAI    : base_url=https://api.openai.com/v1
-  - Custom    : base_url=<your endpoint, e.g. http://localhost:11434/v1>
-"""
-
 from __future__ import annotations
 from pydantic_settings import BaseSettings, SettingsConfigDict
 

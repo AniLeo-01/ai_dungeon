@@ -1,11 +1,3 @@
-"""
-Tool 3 — Character Designer: enemies and NPCs.
-
-Tells the AI *what kinds* of characters to build (minion, elite, boss,
-guide, trader, lore-keeper) and lets it invent everything else — names,
-stats, sprites, dialogue, and loot — to fit the world.
-"""
-
 import json
 from smolagents import Tool
 from .base import llm_json

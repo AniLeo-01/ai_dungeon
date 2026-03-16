@@ -1,5 +1,3 @@
-"""Tool 4 — Item Forge: starting items, abilities, chest loot."""
-
 import json
 from smolagents import Tool
 from .base import llm_json

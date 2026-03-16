@@ -1,5 +1,3 @@
-"""Tool 2 — Story Writer: 3-chapter quest narrative."""
-
 import json
 from smolagents import Tool
 from .base import llm_json

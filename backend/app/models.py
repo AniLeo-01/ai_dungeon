@@ -1,5 +1,3 @@
-"""app/models.py — SQLAlchemy ORM models (PostgreSQL)."""
-
 import uuid
 from datetime import datetime, timezone
 from sqlalchemy import (

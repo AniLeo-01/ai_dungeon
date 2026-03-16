@@ -1,9 +1,3 @@
-"""
-agents/fallback_mapgen.py
-Built-in map + state builder — used when the AI-generated game_logic
-module fails to execute. Guarantees a fully playable fallback.
-Uses procedural random generation for unique maps each run.
-"""
 import random, copy
 
 MAP_WIDTH  = 20

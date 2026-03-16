@@ -1,33 +1,3 @@
-"""
-agents/tools/base.py
-────────────────────────────────────────────────────────────────────
-Shared LLM client used by every smolagents Tool.
-
-Uses the openai.OpenAI client configured with base_url + api_key so
-that a single interface works across all three provider types:
-
-  Provider     LLM_PROVIDER   base_url
-  ─────────    ────────────   ────────────────────────────────────
-  Anthropic    anthropic      https://api.anthropic.com/v1
-  OpenAI       openai         https://api.openai.com/v1
-  Custom       custom         http://localhost:11434/v1  (Ollama etc.)
-
-Anthropic exposes an OpenAI-compatible chat-completions endpoint at
-/v1/messages.  The only extra requirement is the header:
-  anthropic-version: 2023-06-01
-which is injected automatically from settings.resolved_extra_headers.
-
-All env vars are read from settings (app/config.py):
-  LLM_PROVIDER      anthropic | openai | custom   (default: anthropic)
-  ANTHROPIC_API_KEY set when LLM_PROVIDER=anthropic
-  OPENAI_API_KEY    set when LLM_PROVIDER=openai
-  LLM_API_KEY       generic override (any provider)
-  LLM_BASE_URL      override the preset base URL
-  LLM_MODEL         override the preset model name
-  LLM_EXTRA_HEADERS JSON string of extra headers override
-────────────────────────────────────────────────────────────────────
-"""
-
 from __future__ import annotations
 
 import asyncio

@@ -1,8 +1,3 @@
-"""
-routers/hero.py
-POST /api/hero/generate — AI-generate a unique hero class for the given RPG type
-"""
-
 from __future__ import annotations
 
 from fastapi import APIRouter

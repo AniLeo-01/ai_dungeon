@@ -1,19 +1,3 @@
-"""
-agents/orchestrator.py
-─────────────────────────────────────────────────────────────
-DungeonForge Orchestrator Agent (smolagents-powered)
-
-Architecture:
-  • A smolagents ToolCallingAgent acts as the top-level coordinator.
-  • 7 specialised Tool subclasses are registered with the agent.
-  • The orchestrator calls tools in a deterministic pipeline so we can
-    stream granular progress events back to the SSE endpoint.
-  • Code-generation steps use the tools for AI calls; verification uses
-    CodeVerifierTool which auto-fixes errors via a second LLM pass.
-  • The final compiled game artifact is stored in PostgreSQL.
-─────────────────────────────────────────────────────────────
-"""
-
 from __future__ import annotations
 
 import asyncio

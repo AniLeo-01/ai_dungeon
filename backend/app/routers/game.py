@@ -1,15 +1,3 @@
-"""
-routers/game.py
-GET  /api/game/{id}              — full game state
-POST /api/game/{id}/move         — move player
-POST /api/game/{id}/attack       — combat attack / ability
-POST /api/game/{id}/potion       — use potion in combat
-POST /api/game/{id}/use-item     — use/equip inventory item
-POST /api/game/{id}/unequip      — unequip item from slot
-POST /api/game/{id}/dialogue     — NPC AI dialogue
-POST /api/game/{id}/advance-chapter — advance to next chapter (new map)
-"""
-
 from __future__ import annotations
 import copy, json
 from fastapi import APIRouter, Depends, HTTPException

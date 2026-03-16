@@ -1,4 +1,3 @@
-"""Alembic async migration environment."""
 import asyncio
 from logging.config import fileConfig
 from sqlalchemy.ext.asyncio import create_async_engine

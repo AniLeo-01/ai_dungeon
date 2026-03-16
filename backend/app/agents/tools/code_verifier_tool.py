@@ -1,13 +1,3 @@
-"""
-Tool 7 — Code Verifier
-Validates generated Python and TypeScript/React code for:
-  - Syntax errors (ast.parse, py_compile, tsc)
-  - Structural completeness (required exports/interfaces)
-  - Game logic correctness (runtime end-to-end tests for Python,
-    interaction pattern checks for TSX)
-  - Full game flow: spawn → explore → combat → loot → heal → level → victory
-"""
-
 import ast
 import copy
 import py_compile

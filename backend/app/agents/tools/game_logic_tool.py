@@ -1,12 +1,3 @@
-"""
-Tool 5 — Game Logic Generator
-Generates a complete Python module (game_logic.py) containing:
-  - Map generation
-  - Combat math (damage rolls, XP, level-up)
-  - Game state dataclasses
-  - All pure functions used by the FastAPI routes
-"""
-
 import json
 from smolagents import Tool
 from .base import llm_code
